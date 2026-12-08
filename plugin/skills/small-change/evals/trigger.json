@@ -1,0 +1,50 @@
+[
+  {
+    "query": "この機能、将来の拡張に備えてプラグインの仕組みにしておいた方がいいかな？",
+    "should_trigger": true
+  },
+  {
+    "query": "通知の送り先を設定ファイルで切り替えられるようにしようと思う。今は Slack だけ",
+    "should_trigger": true
+  },
+  {
+    "query": "このリファクタリング、どういう順番でコミットを分ければいい？",
+    "should_trigger": true
+  },
+  {
+    "query": "差分が 800 行になった。もっと小さくできないか見て",
+    "should_trigger": true
+  },
+  {
+    "query": "使っていない関数がいくつか残っている。新しい機能を足す前に何をすべき？",
+    "should_trigger": true
+  },
+  {
+    "query": "100 ファイルの import の書き方をまとめて直したい。どう進める？",
+    "should_trigger": true
+  },
+  {
+    "query": "この API の入力の検証を、どこに書けばいいか教えて",
+    "should_trigger": false
+  },
+  {
+    "query": "テストが日付によって落ちたり通ったりする。直して",
+    "should_trigger": false
+  },
+  {
+    "query": "本番でだけ 500 が出る。原因を調べて",
+    "should_trigger": false
+  },
+  {
+    "query": "このベンチマークの結果、速くなったと言っていい？",
+    "should_trigger": false
+  },
+  {
+    "query": "夜のあいだに Cron で動くスクリプトが二重に動いた",
+    "should_trigger": false
+  },
+  {
+    "query": "Slack への通知の文面を日本語で書いて",
+    "should_trigger": false
+  }
+]

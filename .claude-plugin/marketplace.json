@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "namustack",
+  "description": "namustack を配るためのマーケットプレイス",
+  "owner": {
+    "name": "namu112358",
+    "url": "https://github.com/namu112358"
+  },
+  "plugins": [
+    {
+      "name": "namustack",
+      "description": "コードを書く・直す・テストを書く・確かめる・レビューするときの原則を、場面ごとの Skill にまとめたもの",
+      "source": "./plugin",
+      "category": "productivity"
+    }
+  ]
+}

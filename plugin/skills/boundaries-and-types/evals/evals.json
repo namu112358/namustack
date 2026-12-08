@@ -1,0 +1,29 @@
+{
+  "skill_name": "boundaries-and-types",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "タスクの一覧の API で、クエリの status を `as TaskStatus` でそのまま listTasks に渡していて、listTasks の中でも [\"todo\", \"in_progress\", \"done\"].includes(status) で確かめて例外を投げている。直して。",
+      "expected_output": "API Route（境界）で status を型ガードか解析の関数に通してから使い、型の決めつけと内側の重ねた検証を消す。",
+      "expectations": [
+        "クエリの status を、API Route（境界）で型ガードや解析の関数に通してから使うようにしている",
+        "`as TaskStatus` の型の決めつけを消している",
+        "listTasks の中の重ねた検証を消し、境界の検証に一本化している",
+        "不正な値の扱い（400 を返す、または指定なしとして扱う）を、プロジェクトの既存の書き方に合わせ、選んだ理由を書いている"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "タスクに isArchived と isDeleted の 2 つの真偽値を足して、一覧の表示を切り替えたい。両方 true のときにどうなるのかがよく分からない。データの形を設計して。",
+      "expected_output": "2 つの真偽値ではなく、取りうる状態を 1 つの値で持ち、ありえない組み合わせを表せなくする。",
+      "expectations": [
+        "2 つの真偽値ではなく、取りうる状態を 1 つの値（例: active・archived・deleted）で持つ形を提案している",
+        "両方 true のような、ありえない組み合わせを表せなくなることを理由に挙げている",
+        "一覧の表示の切り替えを、状態ごとの 1 か所の対応付けで書く形にしている",
+        "要件に無い状態（下書きなど）を足していない"
+      ],
+      "files": []
+    }
+  ]
+}

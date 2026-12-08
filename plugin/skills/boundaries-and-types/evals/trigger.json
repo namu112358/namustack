@@ -1,0 +1,50 @@
+[
+  {
+    "query": "フォームから来た値、どこで検証すればいい？ API とライブラリの両方で確かめているんだけど",
+    "should_trigger": true
+  },
+  {
+    "query": "外部 API の JSON を、そのまま型で as して使っている。これでいい？",
+    "should_trigger": true
+  },
+  {
+    "query": "isLoading と isError と hasData のフラグが増えて、ありえない組み合わせが出る",
+    "should_trigger": true
+  },
+  {
+    "query": "ユーザー ID とタスク ID を取り違える不具合があった。型で防げない？",
+    "should_trigger": true
+  },
+  {
+    "query": "このエラー、catch して空の配列を返しているけど大丈夫？",
+    "should_trigger": true
+  },
+  {
+    "query": "新しく請求の機能を作る。最初にデータの形をどう決める？",
+    "should_trigger": true
+  },
+  {
+    "query": "この PR、作りすぎていないか見て",
+    "should_trigger": false
+  },
+  {
+    "query": "テストの期待値が、実装と同じ式で計算されている。直して",
+    "should_trigger": false
+  },
+  {
+    "query": "CI が 2 回に 1 回落ちる。原因を調べて",
+    "should_trigger": false
+  },
+  {
+    "query": "このスクリプト、2 回動かしても大丈夫にしたい",
+    "should_trigger": false
+  },
+  {
+    "query": "PR を出す前に何を確かめればいい？",
+    "should_trigger": false
+  },
+  {
+    "query": "画面の色を暗い表示に合わせて",
+    "should_trigger": false
+  }
+]

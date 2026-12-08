@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Cron のジョブが途中で落ちたとき、やり直すと二重に処理される",
+    "should_trigger": true
+  },
+  {
+    "query": "複数のワーカーが同じキューから仕事を取る。同じ仕事を 2 人が取ってしまう",
+    "should_trigger": true
+  },
+  {
+    "query": "セットアップのスクリプトを、何回実行しても大丈夫にしたい",
+    "should_trigger": true
+  },
+  {
+    "query": "2 つのタブで同じタスクを編集すると、後から保存した方が前の変更を消す",
+    "should_trigger": true
+  },
+  {
+    "query": "並列のサブエージェントが、同じブランチに push して衝突する",
+    "should_trigger": true
+  },
+  {
+    "query": "マイグレーションが途中で失敗した。再実行しても大丈夫な作りにするには？",
+    "should_trigger": true
+  },
+  {
+    "query": "この関数の引数が多すぎる。整理して",
+    "should_trigger": false
+  },
+  {
+    "query": "テストで本物の現在時刻を使っている。直して",
+    "should_trigger": false
+  },
+  {
+    "query": "PR を draft で出すべきか教えて",
+    "should_trigger": false
+  },
+  {
+    "query": "画面の文言を敬語にそろえて",
+    "should_trigger": false
+  },
+  {
+    "query": "API のエラーの形をそろえたい",
+    "should_trigger": false
+  },
+  {
+    "query": "このベンチマークの数字を説明して",
+    "should_trigger": false
+  }
+]

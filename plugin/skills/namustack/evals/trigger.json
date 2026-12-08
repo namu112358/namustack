@@ -1,0 +1,50 @@
+[
+  {
+    "query": "namustack で、この不具合を直して。保存ボタンを 2 回押すとタスクが 2 件できる",
+    "should_trigger": true
+  },
+  {
+    "query": "原則に沿って、通知の設定画面を実装して",
+    "should_trigger": true
+  },
+  {
+    "query": "Issue #42 の実装を始めて。終わったら PR まで出して",
+    "should_trigger": true
+  },
+  {
+    "query": "このリファクタリング、サブエージェントを 3 つ立てて並列でやって",
+    "should_trigger": true
+  },
+  {
+    "query": "src/lib/summary.ts のテストが薄いので書き足して",
+    "should_trigger": true
+  },
+  {
+    "query": "この PR をレビューしてから、指摘を直して",
+    "should_trigger": true
+  },
+  {
+    "query": "この英文のメールを日本語に訳して",
+    "should_trigger": false
+  },
+  {
+    "query": "明日の会議のアジェンダを箇条書きで作って",
+    "should_trigger": false
+  },
+  {
+    "query": "React の useEffect と useLayoutEffect の違いを説明して",
+    "should_trigger": false
+  },
+  {
+    "query": "git の rebase と merge の違いを教えて",
+    "should_trigger": false
+  },
+  {
+    "query": "このスプレッドシートの売上を月ごとに集計して",
+    "should_trigger": false
+  },
+  {
+    "query": "Slack に送る週報の文面を整えて",
+    "should_trigger": false
+  }
+]

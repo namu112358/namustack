@@ -1,0 +1,50 @@
+[
+  {
+    "query": "本番で詳細の画面が 500 になる。直して",
+    "should_trigger": true
+  },
+  {
+    "query": "CI がたまに落ちる。リトライを足せばいい？",
+    "should_trigger": true
+  },
+  {
+    "query": "null の確かめを足したら直ったけど、これで閉じていい？",
+    "should_trigger": true
+  },
+  {
+    "query": "同じ不具合を 2 回直したのに、また出た",
+    "should_trigger": true
+  },
+  {
+    "query": "このエラー、try/catch で握りつぶしてもいい？",
+    "should_trigger": true
+  },
+  {
+    "query": "メモリが少しずつ増えていく原因を調べて",
+    "should_trigger": true
+  },
+  {
+    "query": "新しい画面を作って",
+    "should_trigger": false
+  },
+  {
+    "query": "このテストの書き方、実装に縛られていない？",
+    "should_trigger": false
+  },
+  {
+    "query": "PR の説明文を書いて",
+    "should_trigger": false
+  },
+  {
+    "query": "このスクリプトを、何回動かしても大丈夫にしたい",
+    "should_trigger": false
+  },
+  {
+    "query": "この設計、作りすぎていないか見て",
+    "should_trigger": false
+  },
+  {
+    "query": "2 つの API の応答の速さを測って比べて",
+    "should_trigger": false
+  }
+]

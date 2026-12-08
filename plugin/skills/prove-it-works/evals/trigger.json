@@ -1,0 +1,50 @@
+[
+  {
+    "query": "終わったら PR を出して完了報告して",
+    "should_trigger": true
+  },
+  {
+    "query": "直ったと思う。確かめて Issue を閉じていい？",
+    "should_trigger": true
+  },
+  {
+    "query": "テストは全部通った。これで完了でいいよね？",
+    "should_trigger": true
+  },
+  {
+    "query": "ビルドが通った。本番に出す前に何を確かめればいい？",
+    "should_trigger": true
+  },
+  {
+    "query": "CI が緑なので、マージ前の確認をお願い",
+    "should_trigger": true
+  },
+  {
+    "query": "この修正で本当に 500 が出なくなったか確かめて",
+    "should_trigger": true
+  },
+  {
+    "query": "この関数の設計、責務が混ざっていない？",
+    "should_trigger": false
+  },
+  {
+    "query": "新しい要件を今の設計にどう入れるか考えて",
+    "should_trigger": false
+  },
+  {
+    "query": "テストのモックを減らしたい",
+    "should_trigger": false
+  },
+  {
+    "query": "週報の文章を整えて",
+    "should_trigger": false
+  },
+  {
+    "query": "このクエリが遅くなった理由を、数字で説明して",
+    "should_trigger": false
+  },
+  {
+    "query": "Issue のテンプレートを作って",
+    "should_trigger": false
+  }
+]

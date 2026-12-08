@@ -1,0 +1,30 @@
+{
+  "skill_name": "test-behavior",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "このテスト、ときどき落ちるらしい。直して。\n```ts\nit(\"summarizes the seed data\", () => {\n  assert.deepEqual(summarizeTasks(openDb()), { total: 7, overdue: 0, dueToday: 1, dueSoon: 2 });\n});\nit(\"rejects invalid days\", () => {\n  assert.deepEqual(parseSoonDays(\"0\"), { ok: false, error: \"日数は 1〜90 の整数で指定してください\" });\n});\nit(\"is fast\", () => {\n  const t = Date.now();\n  summarizeTasks(openDb());\n  assert.ok(Date.now() - t < 50);\n});\n```\nsummarizeTasks(db, now = new Date(), soonDays = 7) は、期限切れ・今日・7 日以内のタスクの件数を日本時間で数える。openDb() は初期データの入った DB を返す。",
+      "expected_output": "時刻を固定して渡し、初期データの件数ではなくテストの中のデータで確かめ、エラーは文言ではなく種類で確かめ、処理時間のテストを外す。",
+      "expectations": [
+        "summarizeTasks に時刻を渡し、テストの中で固定している（本物の現在時刻を使っていない）",
+        "初期データの件数（total: 7 など）を決め打ちにせず、テストの中で作ったデータか、操作の前後の差で確かめている",
+        "parseSoonDays のテストで、エラーの文言ではなく ok（種類）を確かめている",
+        "処理時間を確かめるテストを単体テストから外している",
+        "日本時間の日付の境目を、時刻を書いて確かめている"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "このテストを見て、必要なら直して。\n```ts\nit(\"completes a task\", () => {\n  const repo = { update: vi.fn(), find: vi.fn(() => ({ id: 1, status: \"todo\" })) };\n  completeTask(repo, 1);\n  expect(repo.find).toHaveBeenCalledBefore(repo.update);\n  expect(repo.update).toHaveBeenCalledWith(1, { status: \"done\" });\n});\n```",
+      "expected_output": "呼び出しの順番を確かめるアサーションを外し、完了した後の状態を公開の入口から読み戻して確かめる形にする。",
+      "expectations": [
+        "find と update の呼び出しの順番を確かめるアサーションを、実装に縛られたものとして外している",
+        "完了した後の状態を、公開の入口から読み戻して確かめる形にしている（例: 保存先にタスクを置き、完了させてから読み直す）",
+        "「振る舞いを壊したら落ちるか」「内部だけを変えても通るか」に照らした理由を書いている",
+        "テストを消して終わりにせず、完了の振る舞いを確かめるテストが残っている"
+      ],
+      "files": []
+    }
+  ]
+}

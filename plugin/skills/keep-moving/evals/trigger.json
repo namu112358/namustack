@@ -1,0 +1,50 @@
+[
+  {
+    "query": "もうあまり聞かずに、決めて進めて",
+    "should_trigger": true
+  },
+  {
+    "query": "A と B のどちらの実装がいいか、自分で決めてから始めて",
+    "should_trigger": true
+  },
+  {
+    "query": "夜のあいだ、人がいない状態で Issue を順に片付けて",
+    "should_trigger": true
+  },
+  {
+    "query": "Routine が質問のラベルを付けて止まってばかり。止まらないようにしたい",
+    "should_trigger": true
+  },
+  {
+    "query": "子エージェントが毎回「進めてよいですか」と聞いてくる",
+    "should_trigger": true
+  },
+  {
+    "query": "決めていない仕様があるけど、とりあえず進めておいて",
+    "should_trigger": true
+  },
+  {
+    "query": "このテストを直して",
+    "should_trigger": false
+  },
+  {
+    "query": "PR をレビューして",
+    "should_trigger": false
+  },
+  {
+    "query": "この数字が正しいか確かめて",
+    "should_trigger": false
+  },
+  {
+    "query": "この関数を型で守って",
+    "should_trigger": false
+  },
+  {
+    "query": "会議の議事録を要約して",
+    "should_trigger": false
+  },
+  {
+    "query": "この API の応答を速くして",
+    "should_trigger": false
+  }
+]

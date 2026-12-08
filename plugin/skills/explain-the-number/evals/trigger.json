@@ -1,0 +1,50 @@
+[
+  {
+    "query": "このベンチマークの結果、速くなったと言っていい？",
+    "should_trigger": true
+  },
+  {
+    "query": "A/B テストで申し込みの率が 2% 上がった。採用でいい？",
+    "should_trigger": true
+  },
+  {
+    "query": "PoC の結果をまとめて、効いたかどうか判断して",
+    "should_trigger": true
+  },
+  {
+    "query": "評価のスコアが前より下がった。何が起きているか説明して",
+    "should_trigger": true
+  },
+  {
+    "query": "このクエリを速くしたい。まず何を測ればいい？",
+    "should_trigger": true
+  },
+  {
+    "query": "API の費用が先月より 30% 増えた理由を説明して",
+    "should_trigger": true
+  },
+  {
+    "query": "このテストが落ちる原因を調べて",
+    "should_trigger": false
+  },
+  {
+    "query": "画面にグラフを足して",
+    "should_trigger": false
+  },
+  {
+    "query": "この関数の名前を変えて",
+    "should_trigger": false
+  },
+  {
+    "query": "PR を出す前の確認をして",
+    "should_trigger": false
+  },
+  {
+    "query": "請求の画面を作って",
+    "should_trigger": false
+  },
+  {
+    "query": "依存のライブラリを更新して",
+    "should_trigger": false
+  }
+]

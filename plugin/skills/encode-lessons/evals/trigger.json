@@ -1,0 +1,50 @@
+[
+  {
+    "query": "同じレビューの指摘が何度も出る。再発を防ぎたい",
+    "should_trigger": true
+  },
+  {
+    "query": "振り返りで決まったことを AGENTS.md に足して",
+    "should_trigger": true
+  },
+  {
+    "query": "CLAUDE.md の決まりが増えすぎた。消していいものを選んで",
+    "should_trigger": true
+  },
+  {
+    "query": "この移行、200 ファイルを手で直すしかない？",
+    "should_trigger": true
+  },
+  {
+    "query": "障害の再発防止策を、どこに置けばいいか考えて",
+    "should_trigger": true
+  },
+  {
+    "query": "毎回 PR の本文の書き方を注意している。どうにかしたい",
+    "should_trigger": true
+  },
+  {
+    "query": "このテストが落ちる原因を調べて",
+    "should_trigger": false
+  },
+  {
+    "query": "この API の入力を、どこで検証するべき？",
+    "should_trigger": false
+  },
+  {
+    "query": "PR をレビューして",
+    "should_trigger": false
+  },
+  {
+    "query": "ベンチマークの結果を説明して",
+    "should_trigger": false
+  },
+  {
+    "query": "README の誤字を直して",
+    "should_trigger": false
+  },
+  {
+    "query": "新しい画面を作って",
+    "should_trigger": false
+  }
+]

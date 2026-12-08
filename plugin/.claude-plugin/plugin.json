@@ -1,0 +1,12 @@
+{
+  "name": "namustack",
+  "version": "0.1.0",
+  "description": "コードを書く・直す・テストを書く・確かめる・レビューするときの原則を、場面ごとの Skill にまとめたもの。入口の namustack Skill から、場面に当たる原則を読む。",
+  "author": {
+    "name": "namu112358",
+    "url": "https://github.com/namu112358"
+  },
+  "homepage": "https://github.com/namu112358/namustack",
+  "repository": "https://github.com/namu112358/namustack",
+  "keywords": ["principles", "workflow", "testing", "review", "japanese"]
+}

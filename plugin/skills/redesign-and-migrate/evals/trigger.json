@@ -1,0 +1,50 @@
+[
+  {
+    "query": "今の設計に「チーム」の考え方を足したい。どこから手を付ける？",
+    "should_trigger": true
+  },
+  {
+    "query": "古い fetchUser を新しい getUser に置き換えた。fetchUser は互換のために残すべき？",
+    "should_trigger": true
+  },
+  {
+    "query": "users テーブルの name を first_name と last_name に分けたい。移行の段取りは？",
+    "should_trigger": true
+  },
+  {
+    "query": "このモジュールを 3 段階で書き直す計画を立てて",
+    "should_trigger": true
+  },
+  {
+    "query": "新しい要件が来たけど、今の作りに if を 1 個足せば済みそう。それでいい？",
+    "should_trigger": true
+  },
+  {
+    "query": "API の引数をオブジェクト 1 つにまとめる変更。呼び元が 20 か所ある",
+    "should_trigger": true
+  },
+  {
+    "query": "このコンポーネントのボタンの色を変えて",
+    "should_trigger": false
+  },
+  {
+    "query": "テストが内部のモックだらけで壊れやすい",
+    "should_trigger": false
+  },
+  {
+    "query": "本番のエラーのログを見て、原因を探して",
+    "should_trigger": false
+  },
+  {
+    "query": "PR の本文を書いて",
+    "should_trigger": false
+  },
+  {
+    "query": "この数字、本当に効果があったと言える？",
+    "should_trigger": false
+  },
+  {
+    "query": "同じジョブが 2 回走って、二重に請求された",
+    "should_trigger": false
+  }
+]

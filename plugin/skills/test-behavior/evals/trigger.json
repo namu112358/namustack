@@ -1,0 +1,50 @@
+[
+  {
+    "query": "このテスト、日付が変わると落ちる。直して",
+    "should_trigger": true
+  },
+  {
+    "query": "テストがモックだらけで、リファクタリングのたびに壊れる",
+    "should_trigger": true
+  },
+  {
+    "query": "不具合を直したので、再現のテストを書いて",
+    "should_trigger": true
+  },
+  {
+    "query": "このテストは残すべき？ 消すべき？",
+    "should_trigger": true
+  },
+  {
+    "query": "エラーメッセージを変えたら、テストが 10 個落ちた",
+    "should_trigger": true
+  },
+  {
+    "query": "summarizeTasks の単体テストを書いて",
+    "should_trigger": true
+  },
+  {
+    "query": "CI の設定に Node 22 を足して",
+    "should_trigger": false
+  },
+  {
+    "query": "本番でだけ出る 500 の原因を調べて",
+    "should_trigger": false
+  },
+  {
+    "query": "このベンチマーク、速くなったと言える？",
+    "should_trigger": false
+  },
+  {
+    "query": "この API の入力の検証をどこに置くべき？",
+    "should_trigger": false
+  },
+  {
+    "query": "PR の本文の書き方を教えて",
+    "should_trigger": false
+  },
+  {
+    "query": "同じジョブが二重に動かないようにして",
+    "should_trigger": false
+  }
+]
