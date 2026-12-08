@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""namustack の Skills（skills/）とプラグインの設定を、モデルを呼ばずに機械的に検査する。
+"""namustack の Skills（plugin/skills/）とプラグインの設定を、モデルを呼ばずに機械的に検査する。
 
 使い方:
   python3 scripts/check-skills.py   # 検査する（エラーがあれば終了コード 1）

@@ -79,7 +79,7 @@
 3. 入口（`plugin/skills/namustack/SKILL.md`）の「場面と、読む Skill」の表に 1 行足す。
 4. pstack から訳した中身なら、[plugin/NOTICE.md](plugin/NOTICE.md) の表に元の Skill の名前を足す。
 5. 根拠の節に、もとにした記録へのリンクと、その文面で効き目を測ったかどうかを書く。
-6. 次の 2 つを流して、エラーを 0 件にする。
+6. 次の 3 つを流して、エラーを 0 件にする。
 
 ```bash
 python3 scripts/check-skills.py
