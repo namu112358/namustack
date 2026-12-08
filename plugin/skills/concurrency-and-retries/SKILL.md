@@ -1,6 +1,6 @@
 ---
 name: concurrency-and-retries
-description: 同時に動く処理（並列のエージェント・ジョブ・ワーカー・複数の画面からの更新）が同じファイル・ブランチ・キー・行・状態を書くとき、途中で落ちてもやり直せる処理（コマンド・定期実行・キューの処理・セットアップのスクリプト・マイグレーション）を作るとき、ロックや再試行を足したくなったときに使う。共有をなくしてから順番に並べ、何回動いても同じ結果に収束させるための原則（pstack の Separate Before Serializing Shared State・Make Operations Idempotent）。
+description: 同時に動く処理（並列のエージェント・ジョブ・ワーカー・複数の画面からの更新）が同じファイル・ブランチ・キー・行・状態を書くとき、途中で落ちてもやり直せる処理（コマンド・定期実行・キューの処理・セットアップのスクリプト・マイグレーション）を作るとき、ロックや再試行を足したくなったときに使う。共有をなくしてから順番に並べ、何回動いても同じ結果に収束させるための原則。
 ---
 
 # 共有をなくし、やり直しても同じ結果にする
@@ -25,7 +25,6 @@ description: 同時に動く処理（並列のエージェント・ジョブ・�
 
 ## 根拠
 
-- pstack: `principle-separate-before-serializing-shared-state`・`principle-make-operations-idempotent`（[NOTICE.md](../../NOTICE.md)）。
 - [namu112358/poc-software-factory-20261112](https://github.com/namu112358/poc-software-factory-20261112) の `docs/results/factory-idempotency.md`。
   - 作業の開始の合図を付ける役を 1 つに絞り、判定をスクリプトに置いた。すると、作業中の数の最大が 9 から 4 になり、同じ仕事の二重の取り出しは 0 になった。
   - 付ける直前に読み直しても、数秒のすき間での二重の処理は 5 件残った（害は記録の重複だけ）。

@@ -1,6 +1,6 @@
 ---
 name: redesign-and-migrate
-description: 既存の設計に新しい要件を入れるとき、内部の API・関数の引数・データの形を新しいものに置き換えるとき、段階を区切った書き直しや移行の計画を立てるとき、互換のための層や古い関数を残すか迷ったときに使う。継ぎ足さずに設計から考え直し、呼び元を移して古いものを同じ変更で消すための原則（pstack の Redesign From First Principles・Migrate Callers Then Delete Legacy APIs・Outcome-Oriented Execution）。
+description: 既存の設計に新しい要件を入れるとき、内部の API・関数の引数・データの形を新しいものに置き換えるとき、段階を区切った書き直しや移行の計画を立てるとき、互換のための層や古い関数を残すか迷ったときに使う。継ぎ足さずに設計から考え直し、呼び元を移して古いものを同じ変更で消すための原則。
 ---
 
 # 設計を考え直し、古いものを消す
@@ -33,5 +33,4 @@ description: 既存の設計に新しい要件を入れるとき、内部の API
 
 ## 根拠
 
-- pstack: `principle-redesign-from-first-principles`・`principle-migrate-callers-then-delete-legacy-apis`・`principle-outcome-oriented-execution`（[NOTICE.md](../../NOTICE.md)）。
-- この Skill の文面では、まだ効き目を測っていない。
+- もとにした PoC の記録は無い。この Skill の文面では、まだ効き目を測っていない。

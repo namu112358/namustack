@@ -1,6 +1,6 @@
 ---
 name: boundaries-and-types
-description: 外から来る値（画面や API の入力・クエリパラメータ・外部 API の応答・設定・環境変数・DB の行）を検証するとき、エラー処理を書くとき、型・関数の引数・状態の持ち方を決めるとき、if や switch の分岐・真偽値のフラグが増えてきたとき、新しい機能のデータの形を決めるときに使う。検証を境界に集め、型で不正な状態を作れなくし、業務の決まりを構造で表すための原則（早く失敗する・pstack の Boundary Discipline・Type System Discipline・Model the Domain・Foundational Thinking）。
+description: 外から来る値（画面や API の入力・クエリパラメータ・外部 API の応答・設定・環境変数・DB の行）を検証するとき、エラー処理を書くとき、型・関数の引数・状態の持ち方を決めるとき、if や switch の分岐・真偽値のフラグが増えてきたとき、新しい機能のデータの形を決めるときに使う。検証を境界に集め、型で不正な状態を作れなくし、業務の決まりを構造で表すための原則（早く失敗する）。
 ---
 
 # 境界で確かめ、型で守る
@@ -40,6 +40,5 @@ description: 外から来る値（画面や API の入力・クエリパラメ�
 
 ## 根拠
 
-- pstack: `principle-boundary-discipline`・`principle-type-system-discipline`・`principle-model-the-domain`・`principle-foundational-thinking`（[NOTICE.md](../../NOTICE.md)）。
 - design-principles-review の「早く失敗する、不正な状態を作れなくする」。
 - この Skill の文面では、まだ効き目を測っていない。

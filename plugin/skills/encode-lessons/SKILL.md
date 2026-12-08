@@ -1,6 +1,6 @@
 ---
 name: encode-lessons
-description: 同じ注意・レビューの指摘・やり直しを 2 回したとき、振り返りや障害の後で再発防止を決めるとき、AGENTS.md・CLAUDE.md・手順書・Skill に決まりを足したくなったとき、決まりを消すか迷ったとき、同じ手作業（一括の編集・移行・確かめ）をくり返しそうなときに使う。学びを文章ではなく型・Lint・テスト・スクリプトの仕組みにし、文章にするのはコードから推し量れない決め事だけにするための原則（pstack の Encode Lessons in Structure・Build the Lever と、決まりの効き目を測った結果）。
+description: 同じ注意・レビューの指摘・やり直しを 2 回したとき、振り返りや障害の後で再発防止を決めるとき、AGENTS.md・CLAUDE.md・手順書・Skill に決まりを足したくなったとき、決まりを消すか迷ったとき、同じ手作業（一括の編集・移行・確かめ）をくり返しそうなときに使う。学びを文章ではなく型・Lint・テスト・スクリプトの仕組みにし、文章にするのはコードから推し量れない決め事だけにするための原則（決まりの効き目を測った PoC の結果にもとづく）。
 ---
 
 # 学びを仕組みにする
@@ -30,7 +30,6 @@ description: 同じ注意・レビューの指摘・やり直しを 2 回した�
 
 ## 根拠
 
-- pstack: `principle-encode-lessons-in-structure`・`principle-build-the-lever`（[NOTICE.md](../../NOTICE.md)）。
 - [namu112358/poc-software-factory-20261112](https://github.com/namu112358/poc-software-factory-20261112) の `docs/results/121-rule-effect.md`。
   - 「新しい画面はヘッダーにリンクを足す」は、決まりの前は 2 件中 0 件、決まりを足した後は 2 件中 2 件で守られた。
   - 推し量れる落とし穴（区切りの無いリンクの並び・更新日時の更新漏れなど）は、決まりが無くても 6 件中 6 件で避けた。

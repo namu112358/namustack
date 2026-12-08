@@ -2,7 +2,9 @@
 
 コードを書く・直す・テストを書く・確かめる・レビューするときの原則を、場面ごとの Skill にまとめた Claude Code のプラグインです。
 
-入口の `namustack` Skill に「どの場面で、どの原則を読むか」の表があります。作業の前にこの入口を読み、場面に当たる原則の Skill だけを読みます。原則の多くは pstack（cursor/plugins、MIT）を日本語にし、PoC の結果に合わせて足し引きしたものです（[plugin/NOTICE.md](plugin/NOTICE.md)）。
+入口の `namustack` Skill に「どの場面で、どの原則を読むか」の表があります。作業の前にこの入口を読み、場面に当たる原則の Skill だけを読みます。
+
+どの Skill にも、根拠にした PoC の記録（無いものは無いと書く）と、その文面で効き目を測ったかどうかを書いています。効き目の分からない決まりを、記録から見直したり消したりできるようにするためです。
 
 ## 入っている Skill
 
@@ -62,22 +64,12 @@
 3. **モデルがもともとやることは入れない。** 推し量れる落とし穴は、決まりが無くても避けられた（[poc-software-factory-20261112 の 121](https://github.com/namu112358/poc-software-factory-20261112/blob/main/docs/results/121-rule-effect.md)）。
 4. **プロジェクトの規約が優先する。** PR を draft で出すか、何を人に確かめるかは、プロジェクトごとの規約に従う。
 
-## pstack から入れなかったもの
-
-| pstack のもの | 入れなかった理由 |
-|---|---|
-| `principle-experience-first` | 画面の作り方は、標準では `impeccable` Skill が受け持つ |
-| `principle-exhaust-the-design-space` | 2〜3 案を作って比べる費用が大きい。比べるときは PoC として別に行う |
-| `principle-guard-the-context-window` | Claude Code が自分で行う |
-| `worker.md` の「PR はいつも Ready で出す」と、PR の本文の形 | 標準の規約（まだマージしてはいけない PR は draft にする、テンプレートの見出しに沿う）とぶつかる |
-| `unslop`・`technical-writing` など文章の Skill | 標準では `docs/github-writing.md` と textlint が受け持つ |
-
 ## Skill を足す・直すとき
 
 1. `plugin/skills/<名前>/SKILL.md` に書く。frontmatter は `name`（ディレクトリ名と同じ）と `description`（いつ使うか）だけにする。
 2. `plugin/skills/<名前>/evals/evals.json`（評価ケース）と `evals/trigger.json`（発火すべき例・すべきでない例を 5 件以上ずつ）を置く。
 3. 入口（`plugin/skills/namustack/SKILL.md`）の「場面と、読む Skill」の表に 1 行足す。
-4. pstack から訳した中身なら、[plugin/NOTICE.md](plugin/NOTICE.md) の表に元の Skill の名前を足す。
+4. 他のソフトウェアの文面を写したり訳したりしたときは、そのライセンスが求める表示を [plugin/NOTICE.md](plugin/NOTICE.md) に足す。
 5. 根拠の節に、もとにした記録へのリンクと、その文面で効き目を測ったかどうかを書く。
 6. 次の 3 つを流して、エラーを 0 件にする。
 
@@ -98,7 +90,7 @@ claude plugin validate --strict .claude-plugin/marketplace.json
 - `test-behavior` の決まりの 1〜9 は、規約に置いた同じ文面で効き目を測った。時間がたつと落ちるテストの型（初期データの件数・エラーの文言）が、3 回中 3 回残る状態から 0 回になった（W35）。
 - ほかの Skill の文面と、入口から読ませる作りの効き目は、まだ測っていない。標準を配るリポジトリの PoC で、規約なし・規約だけ・namustack を比べて確かめる予定。
 
-## 出典とライセンス
+## ライセンス
 
-- 出典: [plugin/NOTICE.md](plugin/NOTICE.md)（pstack の MIT ライセンスの表示を含む）。
-- このリポジトリ自身のライセンスは、まだ決めていない。
+- このリポジトリのライセンスは、まだ決めていない。
+- 他のソフトウェアのライセンスの表示: [plugin/NOTICE.md](plugin/NOTICE.md)。

@@ -1,27 +1,8 @@
-# 出典とライセンスの表示
+# 他のソフトウェアのライセンスの表示
 
-namustack の Skill の多くは、pstack の原則の Skill を日本語にし、PoC の結果に合わせて足し引きしたものです。
+Skill の文面の一部には、次のソフトウェアの文面を訳し、改変したものが含まれます。そのライセンス（MIT）の条件に従い、著作権の表示と許諾の文を載せます。
 
-- 元にしたもの: pstack（[cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) の `pstack/skills/`。commit `ecaecf2a4bcdf75d2e0ebfcd3a20dcdbcb2320a8`）
-- ライセンス: MIT（下に全文）
-
-| namustack の Skill | 元にした pstack の Skill |
-|---|---|
-| `namustack`（入口・`worker.md`） | `poteto-mode`・`poteto-mode/worker.md` |
-| `small-change` | `principle-laziness-protocol`・`principle-subtract-before-you-add`・`principle-sequence-verifiable-units`・`principle-minimize-reader-load` |
-| `boundaries-and-types` | `principle-boundary-discipline`・`principle-type-system-discipline`・`principle-model-the-domain`・`principle-foundational-thinking` |
-| `redesign-and-migrate` | `principle-redesign-from-first-principles`・`principle-migrate-callers-then-delete-legacy-apis`・`principle-outcome-oriented-execution` |
-| `concurrency-and-retries` | `principle-separate-before-serializing-shared-state`・`principle-make-operations-idempotent` |
-| `test-behavior` | `principle-test-behavior-not-implementation` |
-| `prove-it-works` | `principle-prove-it-works` |
-| `root-cause` | `principle-fix-root-causes`・`principle-attack-the-premise` |
-| `explain-the-number` | `principle-explain-the-number` |
-| `keep-moving` | `principle-never-block-on-the-human` |
-| `encode-lessons` | `principle-encode-lessons-in-structure`・`principle-build-the-lever` |
-
-`design-review` は、[namu112358/skills-poc-20261109](https://github.com/namu112358/skills-poc-20261109) の `design-principles-review` を元にしています（pstack 由来ではありません）。
-
-## pstack のライセンス
+- [cursor/plugins](https://github.com/cursor/plugins)
 
 ```text
 MIT License

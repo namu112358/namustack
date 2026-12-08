@@ -1,6 +1,6 @@
 ---
 name: small-change
-description: 変更の大きさを決めるとき、抽象・層・インターフェース・設定・汎用の仕組みを足したくなったとき、リファクタリングや作り直しの順番を決めるとき、似た編集をまとめて行うとき、コミットや PR の分け方を決めるときに使う。差分を最小にし、足す前に削り、確かめられる小さな単位で進めるための原則（KISS・YAGNI・pstack の Laziness Protocol・Subtract Before You Add・Sequence Verifiable Units・Minimize Reader Load）。
+description: 変更の大きさを決めるとき、抽象・層・インターフェース・設定・汎用の仕組みを足したくなったとき、リファクタリングや作り直しの順番を決めるとき、似た編集をまとめて行うとき、コミットや PR の分け方を決めるときに使う。差分を最小にし、足す前に削り、確かめられる小さな単位で進めるための原則（KISS・YAGNI）。
 ---
 
 # 小さく変える
@@ -39,6 +39,5 @@ description: 変更の大きさを決めるとき、抽象・層・インター�
 
 ## 根拠
 
-- pstack: `principle-laziness-protocol`・`principle-subtract-before-you-add`・`principle-sequence-verifiable-units`・`principle-minimize-reader-load`（[NOTICE.md](../../NOTICE.md)）。
 - PoC W34（[namu112358/skills-poc-20261109](https://github.com/namu112358/skills-poc-20261109) の `poc/results/workflow/W34/report.md`）: レビューの指摘に沿って直させたとき、1 項目のための汎用の仕組みを消した回数は、設計を見る Skill を使った設定で 2 回中 2 回、道具なしで 2 回中 1 回だった。
 - この Skill の文面では、まだ効き目を測っていない。
